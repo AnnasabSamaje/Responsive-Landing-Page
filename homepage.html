@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My IT services | Landing Page</title>
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* === RESET & BASE STYLES === */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f9fafc; color: #222; line-height: 1.6; }
+    a { text-decoration: none; }
+
+    /* === NAVBAR === */
+    nav {
+      position: fixed; top: 0; width: 100%; background: rgba(0, 29, 61, 0.85);
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 3rem; transition: all 0.3s ease; z-index: 1000;
+    }
+    nav.scrolled { background-color: #001d3d; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+    .logo { font-size: 1.5rem; font-weight: bold; color: #00e0b8; }
+    .nav-links { list-style: none; display: flex; gap: 2rem; }
+    .nav-links li a {
+      color: white; font-weight: 500; border-bottom: 2px solid transparent; padding-bottom:4px;
+      transition: all 0.3s ease;
+    }
+    .nav-links li a:hover { color: #00e0b8; border-bottom: 2px solid #00e0b8; }
+
+    /* === HERO SECTION === */
+    .hero {
+      background: linear-gradient(to right, #001d3d, #003566);
+      color: white; text-align: center; padding: 150px 2rem 100px;
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+    .btn {
+      padding: 0.8rem 2rem; background-color: #00e0b8; color: #001d3d;
+      border: none; font-size: 1rem; border-radius: 5px; cursor: pointer; transition: background 0.3s ease;
+    }
+    .btn:hover { background-color: #00cfa8; }
+
+    /* === FEATURES SECTION === */
+    .features {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem;
+      padding: 3rem 2rem; background-color: #ffffff;
+    }
+    .feature {
+      background: #f1f5f9; padding: 2rem; border-radius: 8px;
+      flex: 1 1 300px; text-align: center; box-shadow:0 2px 6px rgba(0,0,0,0.05);
+    }
+    .feature h3 { margin-bottom: 1rem; color: #003566; }
+
+    
+    
+    /* === MAP SECTION === */
+    .map-container {
+      width: 100%; height: 400px; margin-top: 3rem; border-top: 2px solid #ddd;
+    }
+    .map-container iframe { width:100%; height:100%; border:none; }
+
+    /* === CONTACT / NEWSLETTER === */
+    .contact {
+      background: #fff; padding: 3rem 2rem; text-align: center;
+    }
+    .contact h2 { margin-bottom: 1rem; color: #003566; }
+    .contact form {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;
+    }
+    .contact input[type="text"],
+    .contact input[type="email"] {
+      padding: 0.75rem 1rem; width: 300px; max-width: 100%; border: 1px solid #bbb; border-radius: 4px;
+    }
+    .contact input[type="submit"] {
+      padding: 0.75rem 2rem; background: #00e0b8; color: #001d3d;
+      border: none; border-radius: 4px; font-weight: bold; cursor: pointer; transition: background 0.3s ease;
+    }
+    .contact input[type="submit"]:hover { background: #00cfa8; }
+
+    /* === FOOTER === */
+    footer { background: #001d3d; color: #ddd; text-align: center; padding: 1rem; font-size: 0.9rem; }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 768px) {
+      nav { flex-direction: column; align-items: flex-start; }
+      .nav-links { flex-direction: column; gap: 1rem; margin-top: 1rem; }
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .features { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="logo">My IT Services</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#map">Location</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" data-aos="fade-up">
+    <h1>Welcome to My IT Services</h1>
+    <p>Delivering Scalable Solutions for a Smarter Future</p>
+    <a href="#services"><button class="btn">Explore Services</button></a>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="services">
+    <div class="feature" data-aos="zoom-in">
+      <h3>Custom Software</h3>
+      <p>We develop tailored software solutions aligned with your business needs.</p>
+    </div>
+    <div class="feature" data-aos="zoom-in" data-aos-delay="200">
+      <h3>Cloud Services</h3>
+      <p>Deploy and manage scalable cloud infrastructure using best practices.</p>
+    </div>
+    <div class="feature" data-aos="zoom-in" data-aos-delay="400">
+      <h3>IT Consulting</h3>
+      <p>Strategic advice to streamline operations and accelerate innovation.</p>
+    </div>
+  </section>
+  <!-- HOME SECTION -->
+<section class="home" data-aos="fade-down" style="padding: 100px 2rem 50px; text-align: center; background-color: #ffffff;">
+  <h2 style="color: #003566; font-size: 2rem; margin-bottom: 1rem;">Empowering Your Digital Journey</h2>
+  <p style="max-width: 700px; margin: 0 auto; font-size: 1.1rem; color: #444;">
+    At My IT Services, we specialize in crafting innovative tech solutions tailored to your goals. 
+    From startups to enterprises, we help you scale with confidence. 
+    Let’s build smarter, faster, and more secure systems together.
+  </p>
+</section>
+
+  <!-- MAP SECTION -->
+  <div class="map-container" id="map" data-aos="fade-up">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.1236783695794!2d78.47466057447736!3d17.38504490313286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9785b72d74e3%3A0x2fdd1f43dbb81e9e!2sHyderabad%2C%20Telangana%2C%20India!5e0!3m2!1sen!2sin!4v1699999999999" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+
+  <!-- CONTACT / NEWSLETTER SECTION -->
+  <section class="contact" id="contact" data-aos="fade-right">
+    <h2>Get in Touch or Subscribe</h2>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="submit" value="Submit">
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 My IT Services. All rights reserved.
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+  </script>
+</body>
+</html>
